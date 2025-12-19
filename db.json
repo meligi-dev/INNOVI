@@ -1,0 +1,573 @@
+{
+  "products": [
+    {
+      "id": "1",
+      "name": "Eco-Fleece Hoodie",
+      "price": 1200,
+      "category": "Hoodies",
+      "gender": "Unisex",
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "material": "100% Organic Cotton",
+      "description": "Heavyweight organic cotton fleece with minimalist branding.",
+      "images": [
+        "/images/product-1.png"
+      ],
+      "stock": 20,
+      "isNew": true,
+      "isRecommended": true,
+      "rating": 4.8
+    },
+    {
+      "id": "2",
+      "name": "Bamboo Blend Tee",
+      "price": 450,
+      "originalPrice": 600,
+      "category": "T-Shirts",
+      "gender": "Men",
+      "sizes": [
+        "S",
+        "M",
+        "L"
+      ],
+      "material": "60% Bamboo, 40% Cotton",
+      "description": "Ultra-soft sustainable fabric, breathable for urban wear.",
+      "images": [
+        "/images/product-2.png"
+      ],
+      "stock": 5,
+      "rating": 4.5
+    },
+    {
+      "id": "3",
+      "name": "Recycled Poly Cargo",
+      "price": 1500,
+      "category": "Pants",
+      "gender": "Men",
+      "sizes": [
+        "30",
+        "32",
+        "34",
+        "36"
+      ],
+      "material": "Recycled Polyester Blend",
+      "description": "Durable streetwear cargo pants made from recycled plastics.",
+      "images": [
+        "/images/product-3.png"
+      ],
+      "stock": 15,
+      "isRecommended": true,
+      "rating": 4.2
+    },
+    {
+      "id": "4",
+      "name": "Cairo Oversized Jacket",
+      "price": 2200,
+      "category": "Jackets",
+      "gender": "Women",
+      "sizes": [
+        "M",
+        "L",
+        "XL"
+      ],
+      "material": "Heavy Denim (Ethical Source)",
+      "description": "Inspired by Cairo streets, bold silhouette.",
+      "images": [
+        "/images/product-4.png"
+      ],
+      "stock": 8,
+      "isNew": true,
+      "rating": 4.9
+    },
+    {
+      "id": "5",
+      "name": "Nile Flow Dress",
+      "price": 1800,
+      "category": "Dresses",
+      "gender": "Women",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L"
+      ],
+      "material": "Organic Linen",
+      "description": "Flowing silhouette inspired by the Nile, made for comfort and style.",
+      "images": [
+        "/images/product-5.png"
+      ],
+      "stock": 12,
+      "isRecommended": true,
+      "rating": 4.7
+    },
+    {
+      "id": "6",
+      "name": "Urban Tech Vest",
+      "price": 1350,
+      "category": "Vests",
+      "gender": "Men",
+      "sizes": [
+        "M",
+        "L",
+        "XL"
+      ],
+      "material": "Recycled Nylon",
+      "description": "Utility vest with multiple pockets for the urban explorer.",
+      "images": [
+        "/images/product-6.png"
+      ],
+      "stock": 10,
+      "isNew": true,
+      "rating": 4.6
+    },
+    {
+      "id": "101",
+      "name": "Oversized \"Void\" Hoodie",
+      "category": "Hoodies",
+      "categoryId": 1,
+      "brand": "NightShift",
+      "price": 85,
+      "sizes": [
+        "L"
+      ],
+      "color": "Black",
+      "stock": 50,
+      "images": [
+        "https://images.unsplash.com/photo-1556906781-9a412961c28c?q=80&w=1000&auto=format&fit=crop"
+      ],
+      "description": "Imported from Legacy DB",
+      "rating": 4
+    },
+    {
+      "id": "102",
+      "name": "Vintage Wash Earth Hoodie",
+      "category": "Hoodies",
+      "categoryId": 1,
+      "brand": "UrbanFlow",
+      "price": 90,
+      "sizes": [
+        "XL"
+      ],
+      "color": "Olive",
+      "stock": 30,
+      "images": [
+        "https://images.unsplash.com/photo-1578768079052-aa76e52ff62e?q=80&w=1000&auto=format&fit=crop"
+      ],
+      "description": "Imported from Legacy DB",
+      "rating": 4.3
+    },
+    {
+      "id": "103",
+      "name": "Retro Tokyo Tee",
+      "category": "T-Shirts",
+      "categoryId": 2,
+      "brand": "HypeBeast",
+      "price": 45,
+      "sizes": [
+        "M"
+      ],
+      "color": "White",
+      "stock": 100,
+      "images": [
+        "https://images.unsplash.com/photo-1576566588028-4147f3842f27?q=80&w=1000&auto=format&fit=crop"
+      ],
+      "description": "Imported from Legacy DB",
+      "rating": 4.1
+    },
+    {
+      "id": "104",
+      "name": "Acid Wash Grunge Tee",
+      "category": "T-Shirts",
+      "categoryId": 2,
+      "brand": "NightShift",
+      "price": 40,
+      "sizes": [
+        "L"
+      ],
+      "color": "Grey",
+      "stock": 80,
+      "images": [
+        "https://images.unsplash.com/photo-1583743814966-8936f5b7be1a?q=80&w=1000&auto=format&fit=crop"
+      ],
+      "description": "Imported from Legacy DB",
+      "rating": 3.9
+    },
+    {
+      "id": "105",
+      "name": "Tactical Cargo Pants",
+      "category": "Pants",
+      "categoryId": 3,
+      "brand": "TechWear Co",
+      "price": 120,
+      "sizes": [
+        "32"
+      ],
+      "color": "Black",
+      "stock": 40,
+      "images": [
+        "https://images.unsplash.com/photo-1624378439575-d8705ad7ae80?q=80&w=1000&auto=format&fit=crop"
+      ],
+      "description": "Imported from Legacy DB",
+      "rating": 4.6
+    },
+    {
+      "id": "106",
+      "name": "Baggy Denim Jeans",
+      "category": "Pants",
+      "categoryId": 3,
+      "brand": "MetroVibe",
+      "price": 95,
+      "sizes": [
+        "34"
+      ],
+      "color": "Blue",
+      "stock": 60,
+      "images": [
+        "https://images.unsplash.com/photo-1541099649105-f69ad21f3246?q=80&w=1000&auto=format&fit=crop"
+      ],
+      "description": "Imported from Legacy DB",
+      "rating": 4.4
+    },
+    {
+      "id": "107",
+      "name": "Chunky Dad Sneakers",
+      "category": "Sneakers",
+      "categoryId": 4,
+      "brand": "Strider",
+      "price": 150,
+      "sizes": [
+        "10"
+      ],
+      "color": "White/Cream",
+      "stock": 25,
+      "images": [
+        "https://images.unsplash.com/photo-1552346154-21d32810aba3?q=80&w=1000&auto=format&fit=crop"
+      ],
+      "description": "Imported from Legacy DB",
+      "rating": 4.2
+    },
+    {
+      "id": "108",
+      "name": "High Top Canvas Kicks",
+      "category": "Sneakers",
+      "categoryId": 4,
+      "brand": "Strider",
+      "price": 110,
+      "sizes": [
+        "9"
+      ],
+      "color": "Black",
+      "stock": 45,
+      "images": [
+        "https://images.unsplash.com/photo-1525966222134-fcfa99b8ae77?q=80&w=1000&auto=format&fit=crop"
+      ],
+      "description": "Imported from Legacy DB",
+      "rating": 4.5
+    },
+    {
+      "id": "109",
+      "name": "Distressed Bucket Hat",
+      "category": "Headwear",
+      "categoryId": 5,
+      "brand": "UrbanFlow",
+      "price": 35,
+      "sizes": [
+        "OneSize"
+      ],
+      "color": "Beige",
+      "stock": 70,
+      "images": [
+        "https://images.unsplash.com/photo-1575428652377-a2d80e2277fc?q=80&w=1000&auto=format&fit=crop"
+      ],
+      "description": "Imported from Legacy DB",
+      "rating": 4.1
+    }
+  ],
+  "orders": [
+    {
+      "id": "3795",
+      "userId": "user-1",
+      "items": [
+        {
+          "id": "1",
+          "name": "Eco-Fleece Hoodie",
+          "price": 1200,
+          "category": "Hoodies",
+          "gender": "Unisex",
+          "sizes": [
+            "S",
+            "M",
+            "L",
+            "XL"
+          ],
+          "material": "100% Organic Cotton",
+          "description": "Heavyweight organic cotton fleece with minimalist branding.",
+          "images": [
+            "/images/product-1.png"
+          ],
+          "stock": 20,
+          "isNew": true,
+          "isRecommended": true,
+          "rating": 4.8,
+          "quantity": 1,
+          "selectedSize": "L"
+        }
+      ],
+      "total": 1200,
+      "address": "fheh, Cairo",
+      "paymentMethod": "Cash on Delivery",
+      "status": "Processing",
+      "date": "2025-12-12T14:22:01.068Z",
+      "trackingNumber": "DHL-45000047"
+    },
+    {
+      "id": "b1b8",
+      "userId": "user-1",
+      "items": [
+        {
+          "id": "1",
+          "name": "Eco-Fleece Hoodie",
+          "price": 1200,
+          "category": "Hoodies",
+          "gender": "Unisex",
+          "sizes": [
+            "S",
+            "M",
+            "L",
+            "XL"
+          ],
+          "material": "100% Organic Cotton",
+          "description": "Heavyweight organic cotton fleece with minimalist branding.",
+          "images": [
+            "/images/product-1.png"
+          ],
+          "stock": 20,
+          "isNew": true,
+          "isRecommended": true,
+          "rating": 4.8,
+          "quantity": 1,
+          "selectedSize": "L"
+        }
+      ],
+      "total": 1200,
+      "address": "fdf, Cairo",
+      "paymentMethod": "Cash on Delivery",
+      "status": "Processing",
+      "date": "2025-12-12T14:34:07.990Z",
+      "trackingNumber": "DHL-68402765"
+    },
+    {
+      "id": "3870",
+      "userId": "user-1",
+      "items": [
+        {
+          "id": "1",
+          "name": "Eco-Fleece Hoodie",
+          "price": 1200,
+          "category": "Hoodies",
+          "gender": "Unisex",
+          "sizes": [
+            "S",
+            "M",
+            "L",
+            "XL"
+          ],
+          "material": "100% Organic Cotton",
+          "description": "Heavyweight organic cotton fleece with minimalist branding.",
+          "images": [
+            "/images/product-1.png"
+          ],
+          "stock": 20,
+          "isNew": true,
+          "isRecommended": true,
+          "rating": 4.8,
+          "quantity": 1,
+          "selectedSize": "L"
+        }
+      ],
+      "total": 1200,
+      "address": "fdf, Cairo",
+      "paymentMethod": "Cash on Delivery",
+      "status": "Processing",
+      "date": "2025-12-12T14:36:38.223Z",
+      "trackingNumber": "DHL-76054797"
+    },
+    {
+      "id": "b58b",
+      "userId": "user-1",
+      "items": [
+        {
+          "id": "3",
+          "name": "Recycled Poly Cargo",
+          "price": 1500,
+          "category": "Pants",
+          "gender": "Men",
+          "sizes": [
+            "30",
+            "32",
+            "34",
+            "36"
+          ],
+          "material": "Recycled Polyester Blend",
+          "description": "Durable streetwear cargo pants made from recycled plastics.",
+          "images": [
+            "/images/product-3.png"
+          ],
+          "stock": 15,
+          "isRecommended": true,
+          "rating": 4.2,
+          "quantity": 1,
+          "selectedSize": "34"
+        }
+      ],
+      "total": 1500,
+      "address": "jhhg, Cairo",
+      "paymentMethod": "Cash on Delivery",
+      "status": "Processing",
+      "date": "2025-12-12T14:37:46.977Z",
+      "trackingNumber": "DHL-63563356"
+    },
+    {
+      "id": "59b8",
+      "userId": "user-1",
+      "items": [
+        {
+          "id": "1",
+          "name": "Eco-Fleece Hoodie",
+          "price": 1200,
+          "category": "Hoodies",
+          "gender": "Unisex",
+          "sizes": [
+            "S",
+            "M",
+            "L",
+            "XL"
+          ],
+          "material": "100% Organic Cotton",
+          "description": "Heavyweight organic cotton fleece with minimalist branding.",
+          "images": [
+            "/images/product-1.png"
+          ],
+          "stock": 20,
+          "isNew": true,
+          "isRecommended": true,
+          "rating": 4.8,
+          "quantity": 1,
+          "selectedSize": "L"
+        },
+        {
+          "id": "3",
+          "name": "Recycled Poly Cargo",
+          "price": 1500,
+          "category": "Pants",
+          "gender": "Men",
+          "sizes": [
+            "30",
+            "32",
+            "34",
+            "36"
+          ],
+          "material": "Recycled Polyester Blend",
+          "description": "Durable streetwear cargo pants made from recycled plastics.",
+          "images": [
+            "/images/product-3.png"
+          ],
+          "stock": 15,
+          "isRecommended": true,
+          "rating": 4.2,
+          "quantity": 1,
+          "selectedSize": "32"
+        }
+      ],
+      "total": 2700,
+      "address": "jhhg, Cairo",
+      "paymentMethod": "Cash on Delivery",
+      "status": "Processing",
+      "date": "2025-12-12T14:42:07.134Z",
+      "trackingNumber": "DHL-84663378"
+    }
+  ],
+  "support": [],
+  "categories": [
+    {
+      "id": "1",
+      "name": "Hoodies & Sweatshirts"
+    },
+    {
+      "id": "2",
+      "name": "Graphic Tees"
+    },
+    {
+      "id": "3",
+      "name": "Cargo & Techwear Pants"
+    },
+    {
+      "id": "4",
+      "name": "Sneakers"
+    },
+    {
+      "id": "5",
+      "name": "Headwear"
+    }
+  ],
+  "customers": [
+    {
+      "id": "1",
+      "name": "Jordan Lee",
+      "email": "jordan@mail.com",
+      "phone": "555-0101",
+      "address": "123 hype St, NY",
+      "gender": "Male",
+      "age": 24
+    },
+    {
+      "id": "2",
+      "name": "Mia Chen",
+      "email": "mia@mail.com",
+      "phone": "555-0102",
+      "address": "456 Vibe Ave, CA",
+      "gender": "Female",
+      "age": 21
+    },
+    {
+      "id": "3",
+      "name": "Alex Ross",
+      "email": "alex@mail.com",
+      "phone": "555-0103",
+      "address": "789 Metro Rd, TX",
+      "gender": "Non-Bin",
+      "age": 27
+    },
+    {
+      "id": "4",
+      "name": "Sarah Connor",
+      "email": "sarah@mail.com",
+      "phone": "555-0104",
+      "address": "321 Future Ln, WA",
+      "gender": "Female",
+      "age": 29
+    },
+    {
+      "id": "1765550178105",
+      "name": "meligi",
+      "email": "meligim123@gmail.com",
+      "phone": "",
+      "address": "",
+      "gender": "Unspecified",
+      "age": 0
+    },
+    {
+      "id": "1765550251280",
+      "name": "yossef",
+      "email": "ysss@gmail",
+      "phone": "",
+      "address": "",
+      "gender": "Unspecified",
+      "age": 0
+    }
+  ]
+}
